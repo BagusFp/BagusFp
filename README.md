@@ -10,15 +10,15 @@ I focus on creating applications that are not only functional but also user-frie
 
 ### Core Tech Stacks
 
-[![My Skills](https://skillicons.dev/icons?i=flutter,dart,py,php&perline=9)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?theme=dark&i=flutter,dart,py,php&perline=9)](https://skillicons.dev)
 
 ### Other Tech Stacks
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,nextjs,postgres,mysql,supabase&perline=9)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?theme=dark&i=html,css,js,ts,nextjs,postgres,mysql,supabase&perline=9)](https://skillicons.dev)
 
 ### Tools
 
-[![My Skills](https://skillicons.dev/icons?i=vscode,figma,git,github,postman&perline=9)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?theme=dark&i=vscode,figma,git,github,postman&perline=9)](https://skillicons.dev)
 
 ### Featured Projects
 
@@ -29,9 +29,9 @@ I focus on creating applications that are not only functional but also user-frie
 
 ### Statistics
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=BagusFp&show_icons=true&theme=graywhite)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BagusFp&card_width=495&langs_count=7&layout=compact&theme=graywhite)
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=BagusFp&show_icons=true&theme=transparent&hide_border=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=BagusFp&card_width=495&langs_count=7&layout=compact&theme=transparent&hide_border=true)
 
-![Snake animation](https://raw.githubusercontent.com/BagusFp/BagusFp/output/github-contribution-grid-snake.svg)
+![Snake animation](snake.svg)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2b2b2b,100:6b7280&height=100&section=footer" width="100%" />
